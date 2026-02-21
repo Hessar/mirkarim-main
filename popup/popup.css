@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  width: 320px;
+  background: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.container {
+  padding: 20px;
+}
+
+.setting-group {
+  background: #2a2a3e;
+  border: 1px solid #3a3a50;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.setting-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ddd;
+  margin-bottom: 8px;
+}
+
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.slider-row input[type="range"] {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  background: #3a3a50;
+  border-radius: 3px;
+  outline: none;
+  cursor: pointer;
+}
+
+.slider-row input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff8c00, #1900ff);
+  border: 2px solid #1a1a2e;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(255, 140, 0, 0.3);
+}
+
+.slider-value {
+  min-width: 24px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 800;
+  color: #ff8c00;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ff8c00, #1900ff);
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ffa333, #1900ff);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 140, 0, 0.35);
+}
+
+.btn-secondary {
+  background: #2a2a3e;
+  color: #ccc;
+  border: 1px solid #3a3a50;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #3a3a50;
+  color: #fff;
+}
+
+.icon {
+  font-size: 14px;
+}
+
+.result {
+  background: #2a2a3e;
+  border: 1px solid #3a3a50;
+  border-radius: 8px;
+  padding: 12px 14px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.result.hidden {
+  display: none;
+}
+
+.result #result-count {
+  color: #ff8c00;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.footer {
+  font-size: 10px;
+  color: #666;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.footer a {
+  color: #727272;
+  text-decoration: none;
+}
+ 
+.footer a:hover {
+  text-decoration: underline;
+}
